@@ -7,7 +7,7 @@ metadata:
   owner: developer-experience
 spec:
   lifecycle: production
-  tier: tier-3
+  tier: tier-1
   type: web
 datadog:
   codeLocations:
